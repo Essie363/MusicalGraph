@@ -1,8 +1,8 @@
 ﻿table,count
-artists (total),4927
+artists (total),4935
 with profile,245
-shows,38942
-co_work_edges,52251
+shows,38956
+co_work_edges,52276
 relations (total),288
 relations (classmate),77
 relations (cp),123
