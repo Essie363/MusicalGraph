@@ -1,6 +1,6 @@
 ﻿relation_id,type,actor_a,actor_b,detail,source,status,co_shows
-1,CP,徐杭,吴志军,军杭,user,approved,151
-2,CP,吴志军,赵钱龙,钱军出击,user,approved,149
+1,CP,徐杭,吴志军,军杭,user,approved,152
+2,CP,吴志军,赵钱龙,钱军出击,user,approved,152
 3,CP,翟松,钟嘉诚,钟嘉夜,user,approved,28
 4,CP,叶麒圣,徐丽东,叶东,user,approved,34
 6,CP,郭嘉轩,钟嘉诚,钟花,user,approved,19
@@ -148,7 +148,7 @@
 148,同学,许昌泰,刘子赫,上海视觉艺术学院 2019级同学,derived,approved,2
 149,同学,叶宇锋,亓振源,上海视觉艺术学院 2020级同学,derived,approved,9
 150,同学,赵雨卉,邵玎,上海音乐学院 2014级同学,derived,approved,0
-151,同学,徐泽辉,徐均朔,上海音乐学院 2015级同学,derived,approved,2
+151,同学,徐泽辉,徐均朔,上海音乐学院 2015级同学,derived,approved,3
 152,同学,徐泽辉,顾易,上海音乐学院 2015级同学,derived,approved,0
 153,同学,徐泽辉,王敏辉,上海音乐学院 2015级同学,derived,approved,3
 154,同学,徐泽辉,龚子棋,上海音乐学院 2015级同学,derived,approved,0
@@ -218,10 +218,10 @@
 218,情侣,李政绪,许佳露,,user,approved,0
 219,情侣,徐佳文,蔡馨怡,,user,approved,61
 220,情侣,徐杭,邹子月,,user,approved,0
-221,情侣,赵钱龙,柳智彦,,user,approved,34
+221,情侣,赵钱龙,柳智彦,,user,approved,37
 222,情侣,盛可欣,钟汉良,,user,approved,0
 223,情侣,毛寅东,张艺,,user,approved,0
-224,情侣,姜均,何若水,,user,approved,25
+224,情侣,姜均,何若水,,user,approved,28
 225,情侣,王帅,卢梦凡,,user,approved,1
 226,情侣,徐奕然,毛珏懿,,user,approved,41
 227,情侣,赵毅劼,吴哲晗,,user,approved,9
